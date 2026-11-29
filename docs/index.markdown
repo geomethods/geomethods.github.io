@@ -4,11 +4,11 @@
 
 layout: single
 ---
-#### Hello Geographers! Before using this site, please read How to use site below 
+#### Hello Geographers! Before using this site, please read how to use site below 
 {% include figure popup=true image_path="/assets/images/crosswalk_ex.jpg" alt="Alt text" %} 
 ## How to use this site
 
-To navigate to a specific site for a workflow, see the [Workflow](/workflow/) tab on the masthead or the Workflow Site tab on the left. If you want to see some of the supporting literature behind each this site, see the [Literature](/lit/) tab on the masthead. For information about site collaborators, see [About](/about/). To view all posts,see [Posts](/post/)  Below is the Rationale for the creation of this site.
+To navigate to a specific site for a workflow, see the [Workflow](/workflow/) tab on the masthead or the Workflow Site tab on the left. If you want to see some of the supporting literature behind this site, see the [Literature](/lit/) tab on the masthead. For information about site collaborators, see [About](/about/). To view all posts, see [Posts](/post/)  Below is the Rationale for the creation of this site.
 
 ## Rationale
 
@@ -18,7 +18,7 @@ I have often found myself grappling with this problem, leading me to frequently 
 
 For students, if one had experience with QGIS, and wanted to implement that workflow into R or Python (or vice versa), it can be difficult to start from scratch on a new platform without relying on AI. If a resource like that existed, it would give students a viable option besides AI to swiftly transfer skills from one system to another. For educators, this type of resource would make teaching new skills to students who already have experience with any geospatial platform much easier, as they could lean on the concepts they know in the platform while teaching them a new one.
 
-In sum, learning analytical geospatial methods is a difficult process that is complicated by the number of platforms available to accomplish a given task. Although technical skills and concepts often carry across platforms, the nuances and quirks of many programming languages and GIS software make it difficult to do the same with workflows. Ergo, the creation of a ‘crosswalk’  between the major geospatial platforms would allow students, educators, and professionals to quickly and effectively compare workflows, smoothening the process of learning how to use an additional platform without the use of AI. 
+In sum, learning analytical geospatial methods is a difficult process that is complicated by the number of platforms available to accomplish a given task. Although technical skills and concepts often carry across platforms, the nuances and quirks of many programming languages and GIS software make it difficult to do the same with workflows. Ergo, the creation of a ‘crosswalk’  between the major geospatial platforms would allow students, educators, and professionals to quickly and effectively compare workflows, smoothing the process of learning how to use an additional platform without the use of AI. 
   
 
 

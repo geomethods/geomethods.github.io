@@ -22,7 +22,7 @@ title: "The Geospatial Methods Crosswalk"
 email: sam.oleary424@gmail.com
 logo: "/assets/images/crosswalk_ex.jpg"
 description: >- # this means to ignore newlines until "baseurl:"
-  A portfolio of my academic and professional experience
+  A website built for the comparison of geospatial workflows
 baseurl: "" # the subpath of your site, e.g. /blog
 url: "" # the base hostname & protocol for your site, e.g. http://example.com
 github_username:  samoleary-portfolio
