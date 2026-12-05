@@ -2,29 +2,32 @@
 
 ## Contributors
 
-Sam O'Leary*, sam.oleary424@gmail.com, @samoleary-portfolio, ORCID link, Middlebury College
+**Sam O'Leary**, sam.oleary424@gmail.com, @samoleary-portfolio, ORCID link, Middlebury College
 
 
-Abstract
+## AWR Workflow 
 
-Write a brief abstract about your research project. If the project is a reproduction or replication study, include the full citation with a statement This study is a reproduction/replication of:
+**Key word**: Areal Interpolation, Overlay, Gerrymandering 
 
-citation to prior study
+**Subject**: Social and Behavioral Sciences: Geography: Geographic Information Sciences
 
-# AWR Workflow 
-
-**Key word**: Comma-separated list of keywords (tags) for searchability. Geographers often use one or two keywords each for: theory, geographic context, and methods.
-**Subject**: select from the BePress Taxonomy
 **Date created**: 9/10/2026
+
 **Date modified**: 12/8/2026
+
 **Spatial Coverage**: New Hampshire
+
 **Spatial Resolution**: 2022 State Senate Districts, NH Tract Boundaries
+
 **Spatial Reference System**: 3437
+
 **Temporal Coverage**: 2022
+
 **Temporal Resolution**: 2022
 
 
 
+## License
 
 Rights: LICENSE: BSD 3-Clause "New" or "Revised"
 Resource type: Collection
@@ -32,6 +35,7 @@ Resource language: English
 Conforms to: Template for Reproducible and Replicable Research in Human-Environment and Geographical Sciences version 1.0, DOI:10.17605/OSF.IO/W29MQ
 Compendium structure and contents
 
+## Structure
 This research compendium is structured with four main directories:
 
 data: contains subdirectories for raw data and derived data.
@@ -51,6 +55,5 @@ Manuscript: docs/manuscript/manuscript.pdf
 Presentation: docs/presentation/presentation.pdf
 Compendium reference
 
-The template_readme.md file contains more information on the design of this template and references used in the design. The Template_LICENSE file provides the BSD 3-Clause license for using this template. To cite the template, please use template_reference.bib or:
-
+Template Reference:
 Kedron, P., & Holler, J. (2023). Template for Reproducible and Replicable Research in Human-Environment and Geographical Sciences. https://doi.org/10.17605/OSF.IO/W29MQ
