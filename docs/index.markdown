@@ -10,6 +10,11 @@ layout: single
 
 To navigate to a specific site for a workflow, see the [Workflow](/workflow/) tab on the masthead or the Workflow Site tab on the left. If you want to see some of the supporting literature behind this site, see the [Literature](/lit/) tab on the masthead. For information about site collaborators, see [About](/about/). To view all posts, see [Posts](/post/)  Below is the Rationale for the creation of this site.
 
+Here are the links to the repositories associated with this site
+
+[geomethods.github.io](https://github.com/geomethods/geomethods.github.io)
+[AWR site](https://github.com/geomethods/awr)
+
 ## Rationale
 
 Given the multifaceted nature of geography, a wide variety of platforms exist to solve various geospatial problems, be it land use change, network analysis, or data presentation. Although some softwares inhabit their own niche, there is a substantial amount of overlap in capabilities between many of these tools, resulting in questions regarding the most efficient tool for a given problem and, principally, how a workflow on one platform can be implemented in another. 
