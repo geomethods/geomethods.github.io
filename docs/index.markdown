@@ -13,7 +13,8 @@ To navigate to a specific site for a workflow, see the [Workflow](/workflow/) ta
 Here are the links to the repositories associated with this site
 
 [geomethods.github.io](https://github.com/geomethods/geomethods.github.io)
-[AWR site](https://github.com/geomethods/awr)
+
+[AWR](https://github.com/geomethods/awr)
 
 ## Rationale
 
