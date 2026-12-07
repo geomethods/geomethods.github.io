@@ -1,8 +1,13 @@
 # The Geospatial Methods Crosswalk
 
+## Abstract
+
+Learning analytical geospatial methods is a difficult process that is complicated by the number of platforms available to accomplish a given task. Although technical skills and concepts often carry across platforms, the nuances and quirks of many programming languages and GIS software make it difficult to do the same with workflows. Ergo, the creation of a ‘crosswalk’ between the major geospatial platforms would allow students, educators, and professionals to quickly and effectively compare workflows, smoothing the process of learning how to use an additional platform without the use of AI.
+
+
 ## Contributors
 
-**Sam O'Leary**, sam.oleary424@gmail.com, @samoleary-portfolio, ORCID link, Middlebury College
+**Sam O'Leary**, sam.oleary424@gmail.com, @samoleary-portfolio, Middlebury College
 
 
 ## [AWR Workflow](https://github.com/geomethods/awr)
