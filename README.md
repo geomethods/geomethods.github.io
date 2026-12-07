@@ -5,7 +5,7 @@
 **Sam O'Leary**, sam.oleary424@gmail.com, @samoleary-portfolio, ORCID link, Middlebury College
 
 
-## [AWR Workflow](https://geomethods.github.io/awr/)
+## [AWR Workflow](https://github.com/geomethods/awr)
 
 **Key word**: Areal Interpolation, Overlay, Gerrymandering 
 
