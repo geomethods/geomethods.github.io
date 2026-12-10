@@ -44,7 +44,9 @@ Compendium structure and contents
 This research compendium is structured with three main directories:
 
 data: contains subdirectories for raw data and derived data.
+
 docs: contains subdirectories for manuscript, presentation, and report
+
 procedure: contains subdirectories for code or software scripts, information about the computational environment in which the research was conducted, and non-code research protocols
 
 
