@@ -4,7 +4,7 @@
 
 layout: single
 ---
-#### Hello Geographers! Before using this site, please read how to use site below 
+#### Hello Geographers! Before using this site, please read how to use this site below 
 {% include figure popup=true image_path="/assets/images/crosswalk_ex.jpg" alt="Alt text" %} 
 ## How to use this site
 
